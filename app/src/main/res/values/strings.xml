@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Dark GPT</string>
+    <string name="notification_listener_label">Dark GPT Message Reader</string>
+    <string name="nav_assistant">Voice</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_device">Controls</string>
+    <string name="nav_settings">Settings</string>
+    <string name="status_online">ONLINE • GEMINI + OFFLINE</string>
+    <string name="status_offline">OFFLINE • LOCAL ENGINE</string>
+    <string name="status_offline_forced">OFFLINE MODE LOCKED</string>
+    <string name="orb_tap_to_speak">Tap orb or speak anytime</string>
+    <string name="orb_listening">Listening…</string>
+    <string name="orb_thinking">Processing…</string>
+    <string name="orb_speaking">Speaking…</string>
+    <string name="input_placeholder">Ask Dark GPT or speak a command…</string>
+    <string name="send_cd">Send command</string>
+    <string name="mic_cd">Start or stop voice listening</string>
+    <string name="logo_cd">Dark GPT emblem</string>
+</resources>
